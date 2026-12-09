@@ -19,7 +19,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The line is 103 characters and 20 words. The program enforces the gate's
+The line is 102 characters and 19 words. The program enforces the gate's
 1-to-199-character limit and refuses to write a blank line.
 
 MIT licensed.
