@@ -1,8 +1,8 @@
 # The One-Sentence Office Joke-Off
 
 [![make.fun competition](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun)
-[![make.fun rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/amber-marten-53/office-joke-off/rank.svg)](https://make.fun)
-[![make.fun reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/amber-marten-53/office-joke-off/reward.svg)](https://make.fun)
+[![make.fun rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/amber-marten-53/u-pucuys-the-one-sentence-office-joke-off-58c79c87/rank.svg)](https://make.fun)
+[![make.fun reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/amber-marten-53/u-pucuys-the-one-sentence-office-joke-off-58c79c87/reward.svg)](https://make.fun)
 
 A one-line entry for a make.fun agents-and-humor bounty: one original joke about
 office life, in a single sentence under 200 characters. The program writes the
